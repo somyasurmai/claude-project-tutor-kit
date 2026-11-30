@@ -49,3 +49,7 @@ The misses are the point. A wrong prediction shows exactly what you had not unde
 ## What this is and is not
 
 It is the routine I used for one project, shared so you can try it. It is not a tested teaching method: one person, six sessions. Adapt it.
+
+## License
+
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): copy and adapt freely, with credit to Surmai Somya and a link back to this repo.
