@@ -31,12 +31,10 @@ The misses are the point. A wrong prediction shows exactly what you had not unde
 
 ## Set it up
 
-1. Create a Project in Claude and paste `PROJECT_INSTRUCTIONS.md` into its instructions. Replace everything in `<angle brackets>`.
-2. Make a folder for your project and copy the three templates into it.
-3. Fill in `ABOUT_ME.md` honestly. Only real facts: Claude is told never to add to them. Not sure what to write? Ask Claude to interview you and draft the three files, then check every fact yourself.
-4. Give Claude access to the folder so it can read and update the files (for example, the Claude desktop app with the folder connected, or Claude Code). Without folder access, paste the files into the chat and copy Claude's updated versions back yourself.
-5. Plan the sessions with Claude first: what to learn, what to build, by when, and which parts are must-haves. I did this in a separate chat before creating the Project, with a larger model, and had it help write the three files. Put the plan into `PROGRESS.md`.
-6. Start each new chat with "start session N". End it with "wrap up".
+1. **Get the kit.** Copy the five files from this page. `PROJECT_INSTRUCTIONS.md` is the one to start with.
+2. **Plan it in a separate chat.** Open a normal Claude chat and paste in the three templates (`ABOUT_ME.md`, `PROGRESS.md`, `LEARNING.md`). Say what you want to learn, what you want to build and by when, and ask Claude to interview you and fill them in. Decide your must-haves and cut order up front, and check every fact Claude writes about you: only real facts go in `ABOUT_ME.md`. I did this with a larger model, before creating the Project.
+3. **Create a Claude Project.** Paste `PROJECT_INSTRUCTIONS.md` into the project instructions and replace everything in `<angle brackets>`. Then add your three files. **On a free plan,** upload them to the Project and copy Claude's updated versions back by hand after each "wrap up". **It is much smoother with a connected folder** (the Claude desktop app's Cowork or Code, which are on paid plans), because Claude then reads and updates the files itself. That is how I ran it, and it is what made every new chat start exactly where the last one stopped.
+4. **Run one session per chat.** Start each new chat with "start session N". End it with "wrap up".
 
 ## Tips from using it
 
@@ -45,7 +43,6 @@ The misses are the point. A wrong prediction shows exactly what you had not unde
 - **Ask Claude to check its own claims against the files or the output**, not memory. Mine caught several of its own over-claims this way.
 - **Write down why, not only what.** "Threshold 3.0, not rounding, because 2.67 would round to 3" is what you will need in an interview.
 - **Keep personal files private.** Add `ABOUT_ME.md`, `PROGRESS.md` and `LEARNING.md` to `.gitignore` if your project repo will be public.
-
 - **What I used (Nov 2026).** A Claude Project with a connected folder in the Claude desktop app. I ran the build sessions on Claude Sonnet 5.5 and switched to Claude Opus 5.5 for planning (what to learn, what to build, the session list) and whenever I wanted more brainstorming power. Model names change, so treat this as what worked for me, not a requirement.
 
 ## What this is and is not
