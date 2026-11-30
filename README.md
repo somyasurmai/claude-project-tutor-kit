@@ -33,9 +33,9 @@ The misses are the point. A wrong prediction shows exactly what you had not unde
 
 1. Create a Project in Claude and paste `PROJECT_INSTRUCTIONS.md` into its instructions. Replace everything in `<angle brackets>`.
 2. Make a folder for your project and copy the three templates into it.
-3. Fill in `ABOUT_ME.md` honestly. Only real facts: Claude is told never to add to them.
+3. Fill in `ABOUT_ME.md` honestly. Only real facts: Claude is told never to add to them. Not sure what to write? Ask Claude to interview you and draft the three files, then check every fact yourself.
 4. Give Claude access to the folder so it can read and update the files (for example, the Claude desktop app with the folder connected, or Claude Code). Without folder access, paste the files into the chat and copy Claude's updated versions back yourself.
-5. Plan the sessions with Claude in a first chat ("session 0"), and write the plan into `PROGRESS.md`.
+5. Plan the sessions with Claude first: what to learn, what to build, by when, and which parts are must-haves. I did this in a separate chat before creating the Project, with a larger model, and had it help write the three files. Put the plan into `PROGRESS.md`.
 6. Start each new chat with "start session N". End it with "wrap up".
 
 ## Tips from using it
