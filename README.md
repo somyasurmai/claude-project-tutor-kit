@@ -46,6 +46,8 @@ The misses are the point. A wrong prediction shows exactly what you had not unde
 - **Write down why, not only what.** "Threshold 3.0, not rounding, because 2.67 would round to 3" is what you will need in an interview.
 - **Keep personal files private.** Add `ABOUT_ME.md`, `PROGRESS.md` and `LEARNING.md` to `.gitignore` if your project repo will be public.
 
+- **What I used (Nov 2026).** A Claude Project with a connected folder in the Claude desktop app. I ran the build sessions on Claude Sonnet 5.5 and switched to Claude Opus 5.5 for planning (what to learn, what to build, the session list) and whenever I wanted more brainstorming power. Model names change, so treat this as what worked for me, not a requirement.
+
 ## What this is and is not
 
 It is the routine I used for one project, shared so you can try it. It is not a tested teaching method: one person, six sessions. Adapt it.
